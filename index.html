@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Morgan, a beginner web developer.">
+  <title>Alex Morgan | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Alex Morgan</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn btn-small" type="button" aria-label="Switch between dark and light mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <img class="avatar" src="images/avatar.svg" alt="Illustration of a person's head and shoulders used as a profile picture" width="200" height="200">
+        <div>
+          <h2>About Me</h2>
+          <p>Hi, I'm Alex, a beginner web developer who enjoys turning ideas into clean, friendly web pages. I'm learning HTML, CSS and JavaScript and building a small project every week.</p>
+          <p>My goal is to create fast, accessible websites that work well on every device.</p>
+          <a class="btn" href="#projects">See my work</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML5 &amp; semantic markup</li>
+          <li>CSS3, Flexbox &amp; Grid</li>
+          <li>JavaScript basics</li>
+          <li>Responsive design</li>
+          <li>Git &amp; GitHub</li>
+          <li>Chrome DevTools</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="images/project1.svg" alt="Preview of a personal blog layout with a heading and text lines" width="400" height="240" loading="lazy">
+            <div class="card-body">
+              <h3>Personal Blog</h3>
+              <p>A simple blog layout built with semantic HTML and a clean reading experience.</p>
+              <a class="btn btn-small" href="#">View project</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/project2.svg" alt="Preview of a recipe app card with a title and a button" width="400" height="240" loading="lazy">
+            <div class="card-body">
+              <h3>Recipe Finder</h3>
+              <p>A responsive recipe page that uses CSS Grid to organise ingredients and steps.</p>
+              <a class="btn btn-small" href="#">View project</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/project3.svg" alt="Preview of a to-do list app with a heading and a green button" width="400" height="240" loading="lazy">
+            <div class="card-body">
+              <h3>Task Tracker</h3>
+              <p>A to-do list that lets you add and tick off tasks, built with JavaScript.</p>
+              <a class="btn btn-small" href="#">View project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <form id="contact-form" action="#" method="post" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required aria-describedby="email-error">
+          <p id="email-error" class="error" role="alert"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-success" class="success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alex Morgan. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
